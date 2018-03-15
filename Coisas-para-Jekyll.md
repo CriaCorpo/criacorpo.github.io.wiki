@@ -1,4 +1,4 @@
-Segue uma lista para sites interessantes sobre jekyl que estou testando:
+Segue uma lista para sites interessantes sobre jekyll que estou testando:
 
 ## Temas
 
